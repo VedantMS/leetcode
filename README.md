@@ -154,6 +154,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/VedantMS/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/VedantMS/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1352-product-of-the-last-k-numbers](https://github.com/VedantMS/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/VedantMS/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1375-number-of-times-binary-string-is-prefix-aligned](https://github.com/VedantMS/leetcode/tree/master/1375-number-of-times-binary-string-is-prefix-aligned) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VedantMS/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1436-destination-city](https://github.com/VedantMS/leetcode/tree/master/1436-destination-city) |
@@ -326,6 +327,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/VedantMS/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/VedantMS/leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1331-rank-transform-of-an-array](https://github.com/VedantMS/leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/VedantMS/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1399-count-largest-group](https://github.com/VedantMS/leetcode/tree/master/1399-count-largest-group) |
 | [1436-destination-city](https://github.com/VedantMS/leetcode/tree/master/1436-destination-city) |
 | [1512-number-of-good-pairs](https://github.com/VedantMS/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -1237,6 +1239,7 @@
 | [0981-time-based-key-value-store](https://github.com/VedantMS/leetcode/tree/master/0981-time-based-key-value-store) |
 | [1146-snapshot-array](https://github.com/VedantMS/leetcode/tree/master/1146-snapshot-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/VedantMS/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/VedantMS/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1670-design-front-middle-back-queue](https://github.com/VedantMS/leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [2241-design-an-atm-machine](https://github.com/VedantMS/leetcode/tree/master/2241-design-an-atm-machine) |
 ## Randomized
