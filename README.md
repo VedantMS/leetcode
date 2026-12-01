@@ -133,6 +133,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/VedantMS/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [0999-available-captures-for-rook](https://github.com/VedantMS/leetcode/tree/master/0999-available-captures-for-rook) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/VedantMS/leetcode/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1023-camelcase-matching](https://github.com/VedantMS/leetcode/tree/master/1023-camelcase-matching) |
 | [1030-matrix-cells-in-distance-order](https://github.com/VedantMS/leetcode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1037-valid-boomerang](https://github.com/VedantMS/leetcode/tree/master/1037-valid-boomerang) |
 | [1051-height-checker](https://github.com/VedantMS/leetcode/tree/master/1051-height-checker) |
@@ -827,6 +828,7 @@
 | [0988-smallest-string-starting-from-leaf](https://github.com/VedantMS/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [0990-satisfiability-of-equality-equations](https://github.com/VedantMS/leetcode/tree/master/0990-satisfiability-of-equality-equations) |
 | [1021-remove-outermost-parentheses](https://github.com/VedantMS/leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1023-camelcase-matching](https://github.com/VedantMS/leetcode/tree/master/1023-camelcase-matching) |
 | [1079-letter-tile-possibilities](https://github.com/VedantMS/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/VedantMS/leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/VedantMS/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -1138,6 +1140,7 @@
 | [0692-top-k-frequent-words](https://github.com/VedantMS/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0720-longest-word-in-dictionary](https://github.com/VedantMS/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0820-short-encoding-of-words](https://github.com/VedantMS/leetcode/tree/master/0820-short-encoding-of-words) |
+| [1023-camelcase-matching](https://github.com/VedantMS/leetcode/tree/master/1023-camelcase-matching) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/VedantMS/leetcode/tree/master/1233-remove-sub-folders-from-the-filesystem) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/VedantMS/leetcode/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/VedantMS/leetcode/tree/master/3042-count-prefix-and-suffix-pairs-i) |
@@ -1263,6 +1266,7 @@
 ## String Matching
 |  |
 | ------- |
+| [1023-camelcase-matching](https://github.com/VedantMS/leetcode/tree/master/1023-camelcase-matching) |
 | [1668-maximum-repeating-substring](https://github.com/VedantMS/leetcode/tree/master/1668-maximum-repeating-substring) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/VedantMS/leetcode/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/VedantMS/leetcode/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
@@ -1293,6 +1297,7 @@
 | [0844-backspace-string-compare](https://github.com/VedantMS/leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/VedantMS/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/VedantMS/leetcode/tree/master/0905-sort-array-by-parity) |
+| [1023-camelcase-matching](https://github.com/VedantMS/leetcode/tree/master/1023-camelcase-matching) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VedantMS/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/VedantMS/leetcode/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/VedantMS/leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
