@@ -438,6 +438,7 @@
 | [0342-power-of-four](https://github.com/VedantMS/leetcode/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/VedantMS/leetcode/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/VedantMS/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
+| [0365-water-and-jug-problem](https://github.com/VedantMS/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0367-valid-perfect-square](https://github.com/VedantMS/leetcode/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/VedantMS/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0380-insert-delete-getrandom-o1](https://github.com/VedantMS/leetcode/tree/master/0380-insert-delete-getrandom-o1) |
@@ -603,6 +604,7 @@
 | [0211-design-add-and-search-words-data-structure](https://github.com/VedantMS/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0257-binary-tree-paths](https://github.com/VedantMS/leetcode/tree/master/0257-binary-tree-paths) |
 | [0310-minimum-height-trees](https://github.com/VedantMS/leetcode/tree/master/0310-minimum-height-trees) |
+| [0365-water-and-jug-problem](https://github.com/VedantMS/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0386-lexicographical-numbers](https://github.com/VedantMS/leetcode/tree/master/0386-lexicographical-numbers) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/VedantMS/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/VedantMS/leetcode/tree/master/0501-find-mode-in-binary-search-tree) |
@@ -639,6 +641,7 @@
 | [0133-clone-graph](https://github.com/VedantMS/leetcode/tree/master/0133-clone-graph) |
 | [0301-remove-invalid-parentheses](https://github.com/VedantMS/leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0310-minimum-height-trees](https://github.com/VedantMS/leetcode/tree/master/0310-minimum-height-trees) |
+| [0365-water-and-jug-problem](https://github.com/VedantMS/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/VedantMS/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/VedantMS/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/VedantMS/leetcode/tree/master/0743-network-delay-time) |
@@ -1569,6 +1572,7 @@
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/VedantMS/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/VedantMS/leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/VedantMS/leetcode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/VedantMS/leetcode/tree/master/1447-simplified-fractions) |
@@ -1577,6 +1581,7 @@
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/VedantMS/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/VedantMS/leetcode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1201-ugly-number-iii](https://github.com/VedantMS/leetcode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/VedantMS/leetcode/tree/master/1447-simplified-fractions) |
@@ -1762,4 +1767,12 @@
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/VedantMS/leetcode/tree/master/1631-path-with-minimum-effort) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/VedantMS/leetcode/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/VedantMS/leetcode/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
