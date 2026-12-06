@@ -432,6 +432,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/VedantMS/leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/VedantMS/leetcode/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/VedantMS/leetcode/tree/master/0223-rectangle-area) |
+| [0227-basic-calculator-ii](https://github.com/VedantMS/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/VedantMS/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/VedantMS/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/VedantMS/leetcode/tree/master/0263-ugly-number) |
@@ -808,6 +809,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/VedantMS/leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/VedantMS/leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/VedantMS/leetcode/tree/master/0212-word-search-ii) |
+| [0227-basic-calculator-ii](https://github.com/VedantMS/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0257-binary-tree-paths](https://github.com/VedantMS/leetcode/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/VedantMS/leetcode/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/VedantMS/leetcode/tree/master/0299-bulls-and-cows) |
@@ -1436,6 +1438,7 @@
 | [0143-reorder-list](https://github.com/VedantMS/leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/VedantMS/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/VedantMS/leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0227-basic-calculator-ii](https://github.com/VedantMS/leetcode/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/VedantMS/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0341-flatten-nested-list-iterator](https://github.com/VedantMS/leetcode/tree/master/0341-flatten-nested-list-iterator) |
 | [0445-add-two-numbers-ii](https://github.com/VedantMS/leetcode/tree/master/0445-add-two-numbers-ii) |
