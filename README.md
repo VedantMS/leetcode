@@ -199,6 +199,7 @@
 | [2221-find-triangular-sum-of-an-array](https://github.com/VedantMS/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2241-design-an-atm-machine](https://github.com/VedantMS/leetcode/tree/master/2241-design-an-atm-machine) |
 | [2256-minimum-average-difference](https://github.com/VedantMS/leetcode/tree/master/2256-minimum-average-difference) |
+| [2261-k-divisible-elements-subarrays](https://github.com/VedantMS/leetcode/tree/master/2261-k-divisible-elements-subarrays) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VedantMS/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2270-number-of-ways-to-split-array](https://github.com/VedantMS/leetcode/tree/master/2270-number-of-ways-to-split-array) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/VedantMS/leetcode/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
@@ -345,6 +346,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/VedantMS/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1980-find-unique-binary-string](https://github.com/VedantMS/leetcode/tree/master/1980-find-unique-binary-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/VedantMS/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2261-k-divisible-elements-subarrays](https://github.com/VedantMS/leetcode/tree/master/2261-k-divisible-elements-subarrays) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/VedantMS/leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2374-node-with-highest-edge-score](https://github.com/VedantMS/leetcode/tree/master/2374-node-with-highest-edge-score) |
 | [2424-longest-uploaded-prefix](https://github.com/VedantMS/leetcode/tree/master/2424-longest-uploaded-prefix) |
@@ -1180,6 +1182,7 @@
 | [0820-short-encoding-of-words](https://github.com/VedantMS/leetcode/tree/master/0820-short-encoding-of-words) |
 | [1023-camelcase-matching](https://github.com/VedantMS/leetcode/tree/master/1023-camelcase-matching) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/VedantMS/leetcode/tree/master/1233-remove-sub-folders-from-the-filesystem) |
+| [2261-k-divisible-elements-subarrays](https://github.com/VedantMS/leetcode/tree/master/2261-k-divisible-elements-subarrays) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/VedantMS/leetcode/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/VedantMS/leetcode/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/VedantMS/leetcode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -1517,6 +1520,7 @@
 | [1291-sequential-digits](https://github.com/VedantMS/leetcode/tree/master/1291-sequential-digits) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VedantMS/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1952-three-divisors](https://github.com/VedantMS/leetcode/tree/master/1952-three-divisors) |
+| [2261-k-divisible-elements-subarrays](https://github.com/VedantMS/leetcode/tree/master/2261-k-divisible-elements-subarrays) |
 | [2427-number-of-common-factors](https://github.com/VedantMS/leetcode/tree/master/2427-number-of-common-factors) |
 | [2437-number-of-valid-clock-times](https://github.com/VedantMS/leetcode/tree/master/2437-number-of-valid-clock-times) |
 | [2708-maximum-strength-of-a-group](https://github.com/VedantMS/leetcode/tree/master/2708-maximum-strength-of-a-group) |
@@ -1629,6 +1633,7 @@
 ## Rolling Hash
 |  |
 | ------- |
+| [2261-k-divisible-elements-subarrays](https://github.com/VedantMS/leetcode/tree/master/2261-k-divisible-elements-subarrays) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/VedantMS/leetcode/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/VedantMS/leetcode/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 ## Hash Function
@@ -1636,6 +1641,7 @@
 | ------- |
 | [0705-design-hashset](https://github.com/VedantMS/leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/VedantMS/leetcode/tree/master/0706-design-hashmap) |
+| [2261-k-divisible-elements-subarrays](https://github.com/VedantMS/leetcode/tree/master/2261-k-divisible-elements-subarrays) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/VedantMS/leetcode/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3291-minimum-number-of-valid-strings-to-form-target-i](https://github.com/VedantMS/leetcode/tree/master/3291-minimum-number-of-valid-strings-to-form-target-i) |
 ## Topological Sort
