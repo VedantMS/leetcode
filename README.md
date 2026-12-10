@@ -205,6 +205,7 @@
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/VedantMS/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2270-number-of-ways-to-split-array](https://github.com/VedantMS/leetcode/tree/master/2270-number-of-ways-to-split-array) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/VedantMS/leetcode/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
+| [2295-replace-elements-in-an-array](https://github.com/VedantMS/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2305-fair-distribution-of-cookies](https://github.com/VedantMS/leetcode/tree/master/2305-fair-distribution-of-cookies) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/VedantMS/leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2381-shifting-letters-ii](https://github.com/VedantMS/leetcode/tree/master/2381-shifting-letters-ii) |
@@ -350,6 +351,7 @@
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/VedantMS/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2080-range-frequency-queries](https://github.com/VedantMS/leetcode/tree/master/2080-range-frequency-queries) |
 | [2261-k-divisible-elements-subarrays](https://github.com/VedantMS/leetcode/tree/master/2261-k-divisible-elements-subarrays) |
+| [2295-replace-elements-in-an-array](https://github.com/VedantMS/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/VedantMS/leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2374-node-with-highest-edge-score](https://github.com/VedantMS/leetcode/tree/master/2374-node-with-highest-edge-score) |
 | [2424-longest-uploaded-prefix](https://github.com/VedantMS/leetcode/tree/master/2424-longest-uploaded-prefix) |
@@ -1048,6 +1050,7 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/VedantMS/leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/VedantMS/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VedantMS/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/VedantMS/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3028-ant-on-the-boundary](https://github.com/VedantMS/leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/VedantMS/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/VedantMS/leetcode/tree/master/3360-stone-removal-game) |
