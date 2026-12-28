@@ -884,6 +884,7 @@
 | [0032-longest-valid-parentheses](https://github.com/VedantMS/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/VedantMS/leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/VedantMS/leetcode/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/VedantMS/leetcode/tree/master/0071-simplify-path) |
 | [0126-word-ladder-ii](https://github.com/VedantMS/leetcode/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/VedantMS/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/VedantMS/leetcode/tree/master/0139-word-break) |
@@ -1567,6 +1568,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/VedantMS/leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/VedantMS/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/VedantMS/leetcode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/VedantMS/leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/VedantMS/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/VedantMS/leetcode/tree/master/0225-implement-stack-using-queues) |
