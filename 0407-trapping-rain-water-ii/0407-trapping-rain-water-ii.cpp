@@ -12,7 +12,6 @@ public:
             visited[i][0] = visited[i][cols - 1] = true;
         }
 
-
         for (int i = 1; i < cols - 1; i++) {
             pq.push({heightMap[0][i], 0, i});
             pq.push({heightMap[rows - 1][i], rows - 1, i});
@@ -36,8 +35,9 @@ public:
                         ans += water - heightMap[nr][nc];
                     }
 
-                    pq.push({max(water, heightMap[nr][nc]), nr, nc});
                     visited[nr][nc] = true;
+
+                    pq.push({max(water, heightMap[nr][nc]), nr, nc});
                 }
             }
         }
